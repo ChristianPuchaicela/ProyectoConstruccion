@@ -16,6 +16,7 @@ import { QueryEventEntity } from './entities/query-event.entity';
         DeleteEventEntity,
         QueryEventEntity,
       ],
+      autoLoadEntities: true,
       synchronize: true,
     }),
   ],
